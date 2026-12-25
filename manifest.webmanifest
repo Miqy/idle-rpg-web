@@ -1,0 +1,16 @@
+{
+  "name": "Idle RPG",
+  "short_name": "Idle RPG",
+  "description": "Bohater walczy sam, Ty składasz build – wersja testowa w przeglądarce.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#35444f",
+  "theme_color": "#35444f",
+  "icons": [
+    { "src": "TemplateData/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "TemplateData/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
